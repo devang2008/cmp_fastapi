@@ -62,3 +62,17 @@ allX_files_utf8.txt
 api_files.txt
 api_files_utf8.txt
 app_files_utf8.txt
+
+# Python (FastAPI backend)
+__pycache__/
+*.pyc
+*.pyo
+apps/api/venv/
+apps/api/.env
+
+# Vite build output
+apps/web-vite/dist/
+
+# ML model cache
+apps/api/models_cache/
+
